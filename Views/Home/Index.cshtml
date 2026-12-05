@@ -1,0 +1,108 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<h2 class="page-heading">Hoş geldiniz 👋</h2>
+<p class="page-desc">Sınav sisteminin genel durumu aşağıda.</p>
+
+@* ---- İstatistik kartları (sayılar şimdilik örnek, backend'den gelecek) ---- *@
+<div class="stat-grid">
+    <div class="ant-card ant-card-body stat-card">
+        <div class="stat-icon blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div>
+            <div class="ant-statistic-title">Toplam Sınav</div>
+            <div class="ant-statistic-value">24</div>
+        </div>
+    </div>
+    <div class="ant-card ant-card-body stat-card">
+        <div class="stat-icon green">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+        </div>
+        <div>
+            <div class="ant-statistic-title">Öğrenci</div>
+            <div class="ant-statistic-value">312</div>
+        </div>
+    </div>
+    <div class="ant-card ant-card-body stat-card">
+        <div class="stat-icon gold">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/></svg>
+        </div>
+        <div>
+            <div class="ant-statistic-title">Soru Bankası</div>
+            <div class="ant-statistic-value">1.480</div>
+        </div>
+    </div>
+    <div class="ant-card ant-card-body stat-card">
+        <div class="stat-icon purple">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <div>
+            <div class="ant-statistic-title">Ortalama Puan</div>
+            <div class="ant-statistic-value">72,4</div>
+        </div>
+    </div>
+</div>
+
+<div class="dash-grid">
+
+    @* ---- Yaklaşan sınavlar tablosu ---- *@
+    <div class="ant-card">
+        <div class="ant-card-head">
+            Yaklaşan Sınavlar
+            <a href="#" class="ant-btn ant-btn-primary">+ Yeni Sınav</a>
+        </div>
+        <div class="ant-card-body" style="padding:0">
+            <table class="ant-table">
+                <thead>
+                    <tr>
+                        <th>Sınav Adı</th>
+                        <th>Ders</th>
+                        <th>Tarih</th>
+                        <th>Durum</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Vize Sınavı</td>
+                        <td>Matematik</td>
+                        <td>10.12.2026</td>
+                        <td><span class="ant-tag ant-tag-blue">Planlandı</span></td>
+                    </tr>
+                    <tr>
+                        <td>Quiz 3</td>
+                        <td>Fizik</td>
+                        <td>07.12.2026</td>
+                        <td><span class="ant-tag ant-tag-gold">Hazırlanıyor</span></td>
+                    </tr>
+                    <tr>
+                        <td>Ara Sınav</td>
+                        <td>Programlama</td>
+                        <td>03.12.2026</td>
+                        <td><span class="ant-tag ant-tag-green">Tamamlandı</span></td>
+                    </tr>
+                    <tr>
+                        <td>Deneme Sınavı</td>
+                        <td>Kimya</td>
+                        <td>01.12.2026</td>
+                        <td><span class="ant-tag ant-tag-red">İptal</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    @* ---- Son etkinlikler ---- *@
+    <div class="ant-card">
+        <div class="ant-card-head">Son Etkinlikler</div>
+        <div class="ant-card-body">
+            <ul class="quick-list">
+                <li><span class="dot"></span>Programlama ara sınavı tamamlandı <span class="time">2 sa</span></li>
+                <li><span class="dot" style="background:#52c41a"></span>12 yeni öğrenci eklendi <span class="time">5 sa</span></li>
+                <li><span class="dot" style="background:#faad14"></span>Fizik Quiz 3 düzenlendi <span class="time">1 gün</span></li>
+                <li><span class="dot" style="background:#722ed1"></span>40 yeni soru eklendi <span class="time">2 gün</span></li>
+            </ul>
+        </div>
+    </div>
+</div>
